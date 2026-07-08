@@ -1,0 +1,24 @@
+.theme-peach {
+    --bg: #fffaf8;
+    --bg-soft: #fff1eb;
+    --surface: #ffffff;
+    --surface-2: #fff8f5;
+    --text: #3f3f46;
+    --text-soft: #71717a;
+    --heading: #18181b;
+    --primary: #fb7185;
+    --primary-hover: #f43f5e;
+    --secondary: #fdba74;
+    --accent: #c4b5fd;
+    --border: #fde2e0;
+    --ring: rgba(251, 113, 133, 0.18);
+    --hero-from: #fff1f2;
+    --hero-via: #ffffff;
+    --hero-to: #fff7ed;
+    --badge-bg: #ffe4e6;
+    --badge-text: #be123c;
+    --card-shadow: 0 10px 30px rgba(251, 113, 133, 0.12);
+    --footer-bg: #ffe8ea;
+    --footer-text: #9f1239;
+    --footer-muted: #a16274;
+}

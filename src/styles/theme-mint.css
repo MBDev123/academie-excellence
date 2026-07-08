@@ -1,0 +1,24 @@
+.theme-mint {
+    --bg: #f6fffb;
+    --bg-soft: #ecfdf5;
+    --surface: #ffffff;
+    --surface-2: #f4fffa;
+    --text: #334155;
+    --text-soft: #64748b;
+    --heading: #0f172a;
+    --primary: #34d399;
+    --primary-hover: #10b981;
+    --secondary: #a7f3d0;
+    --accent: #93c5fd;
+    --border: #d7f3e7;
+    --ring: rgba(52, 211, 153, 0.18);
+    --hero-from: #ecfdf5;
+    --hero-via: #ffffff;
+    --hero-to: #eff6ff;
+    --badge-bg: #d1fae5;
+    --badge-text: #047857;
+    --card-shadow: 0 10px 30px rgba(16, 185, 129, 0.12);
+    --footer-bg: #ddfbef;
+    --footer-text: #065f46;
+    --footer-muted: #4b7b6d;
+}

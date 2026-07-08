@@ -1,0 +1,24 @@
+.theme-sunshine {
+    --bg: #fffdf8;
+    --bg-soft: #fff7e8;
+    --surface: #ffffff;
+    --surface-2: #fffaf1;
+    --text: #374151;
+    --text-soft: #6b7280;
+    --heading: #1f2937;
+    --primary: #f59e0b;
+    --primary-hover: #d97706;
+    --secondary: #fde68a;
+    --accent: #f9a8d4;
+    --border: #f3e8d1;
+    --ring: rgba(245, 158, 11, 0.18);
+    --hero-from: #fff7ed;
+    --hero-via: #ffffff;
+    --hero-to: #fff1f2;
+    --badge-bg: #fef3c7;
+    --badge-text: #b45309;
+    --card-shadow: 0 10px 30px rgba(245, 158, 11, 0.12);
+    --footer-bg: #fff4da;
+    --footer-text: #7c4a03;
+    --footer-muted: #9a6b23;
+}
